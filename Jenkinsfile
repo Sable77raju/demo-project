@@ -1,5 +1,7 @@
 currentBuild.displayName = "MicroService-distribution-service-#${currentBuild.number}"
 
+def allowed_users = "admin,rsable"
+
 pipeline {
     agent any
     tools {
